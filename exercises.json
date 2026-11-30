@@ -846,6 +846,228 @@
   "reference": "turc_reference_grammaire.md#3-les-cas"
  },
  {
+  "id": "e3cad0c0753f",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Saat altı____ uyanırım. (à six heures)",
+  "answer": "da",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "altı + da, sans n de liaison : le n vient après le possessif -(s)I.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "d3119255fdeb",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Masanın altı____ bir kedi var. (sous la table)",
+  "answer": "nda",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Ici alt-ı = son dessous (possessif) → n de liaison : altında.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "2edde1d2a709",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Kış____ çok severim. (l'hiver)",
+  "answer": "ı",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "sevmek + accusatif : kışı.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "c2a3cee7117e",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Güneşli günler____ çok severim.",
+  "answer": "i",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "sevmek + accusatif, obligatoire au pluriel : günleri.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "1904ee6155e3",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Bu gömleğ____ fiyatı nedir? (le prix de cette chemise)",
+  "answer": "in",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Génitif : gömlek + in, k → ğ.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "b3ebc846e608",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Annesi____ korkar. (il a peur de sa mère)",
+  "answer": "nden",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "korkmak + ablatif, n de liaison après le possessif -(s)I.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "9a74ce812924",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "IBAN transferi____ öderim. (par virement)",
+  "answer": "yle",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Nom composé en -(s)I + -(y)lA → transferiyle.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "f2424d9904d1",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "İş gününün ardı____ spor yaparım. (après la journée de travail)",
+  "answer": "ndan",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "-(n)In ardından : possessif + n + ablatif.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "cadd4f9dfc81",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "mcq",
+  "display_prompt": "« Je joue au foot » (habitude) :",
+  "answer": "Futbol oynarım.",
+  "alternatives": [],
+  "choices": [
+   "Futbole oynarım.",
+   "Futbol oynarım.",
+   "Futbolda oynarım.",
+   "Futbol yapırım."
+  ],
+  "hint": "",
+  "explanation": "Nom indéfini = nom nu. Pas de datif.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "246c201b5ac7",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "mcq",
+  "display_prompt": "« Je ne regarde pas la télé » (en général) :",
+  "answer": "Televizyon izlemem.",
+  "alternatives": [],
+  "choices": [
+   "Televizyonda izlemem.",
+   "Televizyona izlemem.",
+   "Televizyon izlemem.",
+   "Televizyonu izlemezim."
+  ],
+  "hint": "",
+  "explanation": "televizyon izlemek : nom nu, et ben = -mem.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "cc4ff4fc62e5",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "mcq",
+  "display_prompt": "« Je regarde un autre film » :",
+  "answer": "Başka bir film izlerim.",
+  "alternatives": [],
+  "choices": [
+   "Başka filmi izlerim.",
+   "Başka bir film izlerim.",
+   "Bir başka filmi izlerim.",
+   "Başka filme izlerim."
+  ],
+  "hint": "",
+  "explanation": "un autre = başka bir + nom nu.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "0b9e0179c75f",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "mcq",
+  "display_prompt": "« J'achète un nouveau café » :",
+  "answer": "Yeni bir kahve alırım.",
+  "alternatives": [],
+  "choices": [
+   "Yeni kahveyi alırım.",
+   "Yeni bir kahve alırım.",
+   "Bir yeni kahveyi alırım.",
+   "Yeni kahveye alırım."
+  ],
+  "hint": "",
+  "explanation": "Indéfini : adjectif + bir + nom nu.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "f41925cd5a4c",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je mange du pain. (habitude)",
+  "answer": "Ekmek yerim.",
+  "alternatives": [
+   "Ben ekmek yerim."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Indéfini → nom nu, sans accusatif.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "816a24e50c26",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je bois deux verres de café par jour. (habitude)",
+  "answer": "Günde iki bardak kahve içerim.",
+  "alternatives": [
+   "Ben günde iki bardak kahve içerim.",
+   "Bir günde iki bardak kahve içerim."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "nombre + bardak + kahve, sans « de ».",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
+  "id": "84c9a919d291",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je change le pneu. (geniş zaman)",
+  "answer": "Lastiği değiştiririm.",
+  "alternatives": [
+   "Ben lastiği değiştiririm."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Défini → accusatif, k → ğ : lastiği.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
   "id": "5380f2a844d1",
   "theme": "Comparatif daha — plus [adj] que",
   "theme_slug": "comparatif_daha",
@@ -2849,6 +3071,440 @@
   "choices": [],
   "hint": "",
   "explanation": "çıkar- → çıkarır (2 syllabes → -Ir), puis harmonie en chaîne : mı + sın.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "2e6ac45bfc84",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **yapmak** au geniş zaman (ben)",
+  "answer": "yaparım",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "yap- : 1 syllabe, hors des 13 exceptions → -ar : yap + ar + ım (pas ✗ yapırım).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "ac12e25d158d",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **yemek** au geniş zaman (biz)",
+  "answer": "yeriz",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "ye- finit par une voyelle → -r : ye + r + iz (pas ✗ yeyiriz).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "f4dd35005368",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **sevmek** au geniş zaman (ben)",
+  "answer": "severim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "sev + er + im : une seule marque de geniş zaman (pas ✗ severirim).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "993ad97b745a",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **seyretmek** au geniş zaman (ben)",
+  "answer": "seyrederim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Se conjugue comme etmek : t → d devant voyelle, seyred + er + im.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "f9e27f100942",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **kaybetmek** au geniş zaman (o)",
+  "answer": "kaybeder",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Comme etmek : t → d devant voyelle → kaybeder.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "e394b31e2243",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **uyanmak** au geniş zaman (sen)",
+  "answer": "uyanırsın",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Plusieurs syllabes → -Ir : uyan + ır + sın.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "e412a792e379",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **bulmak** au geniş zaman (onlar)",
+  "answer": "bulurlar",
+  "alternatives": [
+   "bulur"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Exception en -Ir : bul → bulur(lar).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "f12e54649d93",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **değiştirmek** au geniş zaman (siz)",
+  "answer": "değiştirirsiniz",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Plusieurs syllabes → -Ir : değiştir + ir + siniz.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "0e6333abb7c1",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **hoşlanmak** au geniş zaman (ben) — forme négatif",
+  "answer": "hoşlanmam",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Ben négatif = -mAm, sans z (pas ✗ hoşlanmazım).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "82aa131f96fe",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **izlemek** au geniş zaman (ben) — forme négatif",
+  "answer": "izlemem",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Ben négatif = -mAm : izle + mem.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "4e6d2d89d6f8",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **güvenmek** au geniş zaman (biz) — forme négatif",
+  "answer": "güvenmeyiz",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Biz négatif = -mAyIz : güven + me + y + iz.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "325fc7dc5597",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **gitmek** au geniş zaman (ben) — forme négatif",
+  "answer": "gitmem",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Devant une consonne le t reste : git + mem.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "e4d231f47c45",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **sevmek** au geniş zaman (sen) — forme interrogatif",
+  "answer": "sever misin?",
+  "alternatives": [
+   "sever misin"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "La personne va sur mI : sever ⎵ mi + sin.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "730bb5db42aa",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **içmek** au geniş zaman (siz) — forme interrogatif",
+  "answer": "içer misiniz?",
+  "alternatives": [
+   "içer misiniz"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "İçer ⎵ mi + siniz.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "b4eb5c602bfe",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Corrige la faute : Ben spor yapırım.",
+  "answer": "Ben spor yaparım.",
+  "alternatives": [
+   "Spor yaparım."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "yap- : 1 syllabe, hors exceptions → -ar.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "44e7e6cb0161",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Corrige la faute : Sabahları ekmek yeyirim.",
+  "answer": "Sabahları ekmek yerim.",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "ye- + r + im → yerim.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "0130a352cba1",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Corrige la faute : Ben yalandan hoşlanmazım.",
+  "answer": "Ben yalandan hoşlanmam.",
+  "alternatives": [
+   "Yalandan hoşlanmam."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Ben négatif = -mAm.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "84b2707f8252",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Corrige la faute : Ailemle parka giderız.",
+  "answer": "Ailemle parka gideriz.",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Harmonie : e → i, gider + iz.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "e74445fecbbe",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je crois qu'elle est à la cafétéria. (sanmak)",
+  "answer": "Sanırım kafeteryada.",
+  "alternatives": [
+   "Sanırım o kafeteryada."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "sanırım : exception en -Ir, emploi probable.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "0487f39283a7",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je ne regarde pas la télé. (izlemek, habitude)",
+  "answer": "Televizyon izlemem.",
+  "alternatives": [
+   "Ben televizyon izlemem."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Nom nu + négatif ben -mAm.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "7fac908b969f",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Tu me passes le sel ? (uzatmak, demande polie)",
+  "answer": "Bana tuzu uzatır mısın?",
+  "alternatives": [
+   "Tuzu uzatır mısın?",
+   "Bana tuzu uzatır mısın lütfen?",
+   "Tuzu bana uzatır mısın?",
+   "Lütfen bana tuzu uzatır mısın?"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "uzat- : 2 syllabes → -ır, puis mı + sın.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "a98de0e56ed8",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Biz her yaz köye gideriz. » : quel emploi ?",
+  "answer": "Habitude",
+  "alternatives": [],
+  "choices": [
+   "Habitude",
+   "Rica (demande polie)",
+   "Teklif (proposition)",
+   "Futur probable"
+  ],
+  "hint": "",
+  "explanation": "her yaz = habitude.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "bf9b04b6a4e6",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Bana biraz yardım eder misin? » : quel emploi ?",
+  "answer": "Rica (demande polie)",
+  "alternatives": [],
+  "choices": [
+   "Habitude",
+   "Rica (demande polie)",
+   "Teklif (proposition)",
+   "Futur probable"
+  ],
+  "hint": "",
+  "explanation": "L'autre fait quelque chose pour moi, forme interrogative.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "520092b7989f",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Benimle sinemaya gelir misin? » : quel emploi ?",
+  "answer": "Teklif (proposition)",
+  "alternatives": [],
+  "choices": [
+   "Habitude",
+   "Rica (demande polie)",
+   "Teklif (proposition)",
+   "Futur probable"
+  ],
+  "hint": "",
+  "explanation": "benimle : on fait ensemble.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "ed5955edb245",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Belki tatilde İzmir'e gideriz. » : quel emploi ?",
+  "answer": "Futur probable",
+  "alternatives": [],
+  "choices": [
+   "Habitude",
+   "Rica (demande polie)",
+   "Teklif (proposition)",
+   "Futur probable"
+  ],
+  "hint": "",
+  "explanation": "belki : probable, pas certain.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "d544d696bc66",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Dis-le-moi » en demande polie (sen) :",
+  "answer": "Bana söyler misin?",
+  "alternatives": [],
+  "choices": [
+   "Bana söyler.",
+   "Bana söyler misin?",
+   "Bana söylersin mi?",
+   "Bana söylemez."
+  ],
+  "hint": "",
+  "explanation": "Demander au geniş zaman = -r + mI + personne. Bana söyler = il/elle me le dit.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "f4aa74ee99bc",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Başka bir film izle____. (je regarderais)",
+  "answer": "rdim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Conditionnel : -r + -di + -m, dans cet ordre → izlerdim (pas ✗ izledirim).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "8f27431d58d0",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Çok ağla____. (je pleurerais beaucoup)",
+  "answer": "rdım",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "-r + -dı + -m → ağlardım.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "e8aa7c4bc373",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Ona « Bana söyle » de____. (je lui dirais)",
+  "answer": "rdim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "-r + -di + -m → derdim (pas ✗ dedirim).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "456d00d66ef9",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Yeni bir kahve al____. (j'achèterais un nouveau café)",
+  "answer": "ırdım",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "al- exception en -Ir : al + ır + dı + m, harmonie ı.",
   "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
  },
  {
@@ -6725,6 +7381,221 @@
   "choices": [],
   "hint": "",
   "explanation": "söz tutmak = tenir sa promesse (söz + possessif + accusatif : sözünü).",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "d5293d837f78",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Bencil insanlar____ hoşlanmam.",
+  "answer": "dan",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "hoşlanmak + ablatif.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "4a0070bce68e",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Yalnızlık____ hoşlanırım. (la solitude)",
+  "answer": "tan",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "hoşlanmak + ablatif, -tan après consonne sourde k.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "e5a831a6b7af",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Stajyer____ suçlarım. (j'accuse le stagiaire)",
+  "answer": "i",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "suçlamak + accusatif.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "c5a4f81e5dab",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Çikolata____ bayılırım. (j'adore le chocolat)",
+  "answer": "ya",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "bayılmak + datif, y de liaison.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "8665175a80ba",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Durum____ göre. (selon la situation)",
+  "answer": "a",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "göre + datif.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "6a7f36b8ff58",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Arkadaşlarım____ güvenirim. (je fais confiance à mes amis)",
+  "answer": "a",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "güvenmek + datif.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "8927d07c659f",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Hırsızlar tanrısı____ dua ederim. (je prie le dieu des voleurs)",
+  "answer": "na",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "dua etmek + datif, n de liaison après le possessif -(s)I.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "77740a23647f",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Doğum günüm____ unutma! (n'oublie pas mon anniversaire)",
+  "answer": "ü",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "unutmak + accusatif : günüm + ü.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "56811713ce92",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Sence Mert bu hediye____ beğenir mi?",
+  "answer": "yi",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "beğenmek + accusatif, y de liaison.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "fd29f2d8cdde",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "mcq",
+  "display_prompt": "Quel cas pour « hoşlanmak » (bien aimer) ?",
+  "answer": "ablatif",
+  "alternatives": [],
+  "choices": [
+   "accusatif",
+   "datif",
+   "ablatif",
+   "locatif"
+  ],
+  "hint": "",
+  "explanation": "-DAn hoşlanmak : müzikten hoşlanırım.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "3abf8771ae89",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "mcq",
+  "display_prompt": "Quel cas pour « suçlamak » (accuser) ?",
+  "answer": "accusatif",
+  "alternatives": [],
+  "choices": [
+   "accusatif",
+   "datif",
+   "ablatif",
+   "locatif"
+  ],
+  "hint": "",
+  "explanation": "-(y)I suçlamak : stajyeri suçlarım.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "70251463f09b",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "mcq",
+  "display_prompt": "Quel cas pour « güvenmek » (faire confiance) ?",
+  "answer": "datif",
+  "alternatives": [],
+  "choices": [
+   "accusatif",
+   "datif",
+   "ablatif",
+   "locatif"
+  ],
+  "hint": "",
+  "explanation": "-(y)A güvenmek : sana güvenirim.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "78507540bf7e",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je n'aime pas les hypocrites. (hoşlanmak, habitude)",
+  "answer": "İkiyüzlü insanlardan hoşlanmam.",
+  "alternatives": [
+   "Ben ikiyüzlü insanlardan hoşlanmam.",
+   "İkiyüzlülerden hoşlanmam."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Ablatif + négatif ben -mAm.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "8a95a8f2b572",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Mon meilleur ami aime le basket. (hoşlanmak)",
+  "answer": "En iyi arkadaşım basketboldan hoşlanır.",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "hoşlanmak + ablatif : basketboldan.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "7c10ee4cf0e2",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Tu aimes quoi ? (hoşlanmak, sen, plusieurs choses)",
+  "answer": "Nelerden hoşlanırsın?",
+  "alternatives": [
+   "Sen nelerden hoşlanırsın?"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "neler + den : la question porte le cas demandé par le verbe.",
   "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
  },
  {
