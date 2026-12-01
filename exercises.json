@@ -1068,6 +1068,19 @@
   "reference": "turc_reference_grammaire.md#3-les-cas"
  },
  {
+  "id": "553772483e8a",
+  "theme": "Les cas (locatif, accusatif, datif, ablatif, génitif)",
+  "theme_slug": "cas",
+  "type": "fill_blank",
+  "display_prompt": "Hangi yemek____ seviyorsun? (plusieurs plats)",
+  "answer": "leri",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "hangi → accusatif ; pluriel : yemek + ler + i. Un seul plat : hangi yemeği.",
+  "reference": "turc_reference_grammaire.md#3-les-cas"
+ },
+ {
   "id": "5380f2a844d1",
   "theme": "Comparatif daha — plus [adj] que",
   "theme_slug": "comparatif_daha",
@@ -1790,6 +1803,138 @@
   "choices": [],
   "hint": "",
   "explanation": "tam … uygun = 100 % fit, avec le datif : bana, ona.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "14f1e39f9892",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "mcq",
+  "display_prompt": "Ton ami a réussi son examen. Tu dis :",
+  "answer": "Tebrik ederim!",
+  "alternatives": [],
+  "choices": [
+   "Tebrik ederim!",
+   "Mutluluklar dilerim!",
+   "Yine bekleriz!",
+   "Affedersiniz!"
+  ],
+  "hint": "",
+  "explanation": "Tebrik ederim : il y a une réussite (başarı var).",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "e85263d51ed5",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "mcq",
+  "display_prompt": "Tes amis viennent de se marier. Tu dis :",
+  "answer": "Mutluluklar dilerim!",
+  "alternatives": [],
+  "choices": [
+   "Mutluluklar dilerim!",
+   "Sen bilirsin!",
+   "Geçmiş olsun!",
+   "Yine bekleriz!"
+  ],
+  "hint": "",
+  "explanation": "Formule pour un mariage.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "981fc5cf0a33",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "mcq",
+  "display_prompt": "Tu as un empêchement et tu annules le programme. Tu dis :",
+  "answer": "İşim çıktı.",
+  "alternatives": [],
+  "choices": [
+   "İşim çıktı.",
+   "İyi ki varsın.",
+   "Hallettim.",
+   "Fark etmez."
+  ],
+  "hint": "",
+  "explanation": "İşim çıktı → program iptal. Un pépin qui retarde : aksilik çıktı.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "4a696391a179",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "mcq",
+  "display_prompt": "Lequel exprime le plus de certitude (60-65 %) ?",
+  "answer": "Sanırım",
+  "alternatives": [],
+  "choices": [
+   "Sanırım",
+   "Belki",
+   "Galiba"
+  ],
+  "hint": "",
+  "explanation": "Sanırım 60-65 % ; belki / galiba environ 50 %.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "3874d8438800",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "fill_blank",
+  "display_prompt": "Doğum günün____ kutlarım.",
+  "answer": "ü",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "-I kutlarım : accusatif → gününü kutlarım.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "a8fc68bad5fd",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Joyeux anniversaire ! (sen, avec kutlu)",
+  "answer": "Doğum günün kutlu olsun!",
+  "alternatives": [
+   "Doğum günün kutlu olsun"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "… kutlu olsun : sans accusatif.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "5ebe6fe22fed",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Heureusement que tu es là.",
+  "answer": "İyi ki varsın.",
+  "alternatives": [
+   "İyi ki varsın",
+   "İyi ki varsın!"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "İyi ki + var + sın.",
+  "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
+ },
+ {
+  "id": "66720ad2fe36",
+  "theme": "Expressions et structures courantes (lazım / ihtiyaç / kaçırmak / excuses / idiomes gibi)",
+  "theme_slug": "expressions_courantes",
+  "type": "translation",
+  "display_prompt": "[TR → FR] Aksilik çıktı, programa geç kaldım.",
+  "answer": "J'ai eu un contretemps, je suis arrivé en retard au programme.",
+  "alternatives": [
+   "J'ai eu un contretemps, je suis arrivée en retard au programme.",
+   "Il y a eu un contretemps, je suis arrivé en retard au programme.",
+   "J'ai eu un contretemps, je suis en retard au programme."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "aksilik = terslik ; -A geç kalmak = être en retard à.",
   "reference": "turc_reference_grammaire.md#56-lazım---a-ihtiyacı-var--exprimer-le-besoin-et-la-nécessité"
  },
  {
@@ -3505,6 +3650,140 @@
   "choices": [],
   "hint": "",
   "explanation": "al- exception en -Ir : al + ır + dı + m, harmonie ı.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "0399ca0238d5",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **yapmak** au conditionnel (-r + -DI) (sen) — forme interrogatif",
+  "answer": "yapar mıydın?",
+  "alternatives": [
+   "yapar mıydın"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "yapar ⎵ mı + y + dı + n : la marque -DI et la personne vont sur mI.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "b3cb26f7e041",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **gitmek** au conditionnel (-r + -DI) (biz)",
+  "answer": "giderdik",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "git → gid (t → d) + er + di + k → giderdik.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "f12592bc07f8",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **söylemek** au conditionnel (-r + -DI) (ben) — forme négatif",
+  "answer": "söylemezdim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "-mAz + -dI + m : söyle + mez + di + m. Ici le z reste avec ben (≠ söylemem).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "0878e2ba51cb",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Arkadaşının üstüne kahve döktün. Ne yapardın? — Özür dile____.",
+  "answer": "rdim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Question en -rdI → réponse en -rdI : dilerdim.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "6fde9df4ba8d",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Mesela sen kahve döktün. O zaman ne yaparsın? — O zaman özür dile____.",
+  "answer": "rim",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Question au geniş zaman → réponse au geniş zaman : dilerim.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "c5135991418d",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je changerais le pneu.",
+  "answer": "Lastiği değiştirirdim.",
+  "alternatives": [
+   "Ben lastiği değiştirirdim."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "değiştir + ir + di + m ; lastik → lastiği (accusatif, k → ğ).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "129dc8246249",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[TR → FR] Yeni bir kahve alırdım.",
+  "answer": "J'achèterais un nouveau café.",
+  "alternatives": [
+   "Je prendrais un nouveau café.",
+   "J'achèterais un autre café."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "al + ır + dı + m = conditionnel.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "d0c2932f82e1",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Baba, bana bisiklet alır mısın? — Bakarız. » : que veut dire Bakarız ?",
+  "answer": "On verra.",
+  "alternatives": [],
+  "choices": [
+   "On verra.",
+   "On regarde.",
+   "C'est réglé.",
+   "D'accord, promis."
+  ],
+  "hint": "",
+  "explanation": "Düşünürüz / bakarız / hallederiz = réponse évasive. C'est réglé = Hallettim.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "ab8058cb69ca",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Uzayda hayat var mı? » Tu ne sais pas. Tu réponds :",
+  "answer": "Bilmem.",
+  "alternatives": [],
+  "choices": [
+   "Bilmem.",
+   "Bilmez.",
+   "Bilirim.",
+   "Bilmeyiz mi?"
+  ],
+  "hint": "",
+  "explanation": "Bilmem = bilmiyorum (ben négatif -mAm).",
   "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
  },
  {
@@ -7879,6 +8158,38 @@
   "choices": [],
   "hint": "",
   "explanation": "rahatsız olmak = être dérangé (état) / rahatsız etmek = déranger quelqu'un (cause). La personne affectée est à l'accusatif : beni.",
+  "reference": "turc_reference_sessions.md#123-bilmek-vs-tanımak--savoir-vs-connaître-fiche-perso-du-1610"
+ },
+ {
+  "id": "3bd175c832ae",
+  "theme": "Verbes confusables — savoir/connaître, parler/dire, regarder",
+  "theme_slug": "verbes_confusables",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Combien de temps dure le trajet ? (yolculuk)",
+  "answer": "Yolculuk ne kadar sürüyor?",
+  "alternatives": [
+   "Yolculuk ne kadar sürüyor",
+   "Yolculuk ne kadar sürer?"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "sürmek = durer (aussi : conduire).",
+  "reference": "turc_reference_sessions.md#123-bilmek-vs-tanımak--savoir-vs-connaître-fiche-perso-du-1610"
+ },
+ {
+  "id": "1d49a673bd1c",
+  "theme": "Verbes confusables — savoir/connaître, parler/dire, regarder",
+  "theme_slug": "verbes_confusables",
+  "type": "translation",
+  "display_prompt": "[TR → FR] Baklavaya bayılırım.",
+  "answer": "J'adore le baklava.",
+  "alternatives": [
+   "Je raffole du baklava.",
+   "J'adore les baklavas."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "-A bayılmak = adorer ; bayılmak seul = s'évanouir.",
   "reference": "turc_reference_sessions.md#123-bilmek-vs-tanımak--savoir-vs-connaître-fiche-perso-du-1610"
  }
 ]
