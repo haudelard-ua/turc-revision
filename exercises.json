@@ -1254,6 +1254,234 @@
   "reference": "turc_reference_grammaire.md#915-comparatif-daha--plus-adj-que"
  },
  {
+  "id": "5854b12084a6",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Geçen hafta okula gitmedim. ____ hastaydım.",
+  "answer": "Çünkü",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Conséquence puis cause → çünkü.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "fc41846701a2",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Hastaydım. ____ geçen hafta okula gitmedim.",
+  "answer": "Bu yüzden",
+  "alternatives": [
+   "Bu nedenle",
+   "Bu sebeple",
+   "Bunun için",
+   "O yüzden"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Cause puis conséquence → bu yüzden / bu nedenle / bu sebeple / bunun için.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "d49484d5fc1d",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Dün çok yoruldum. ____ toplantımız çok uzun sürdü.",
+  "answer": "Çünkü",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Je suis fatigué (conséquence), car la réunion a duré (cause) → çünkü.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "591b3ea2b385",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Ali çok tembel. ____ sabahları çok geç kalkıyor.",
+  "answer": "Bu yüzden",
+  "alternatives": [
+   "Bu nedenle",
+   "Bu sebeple",
+   "Bunun için",
+   "O yüzden"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Paresseux (cause) → se lève tard (conséquence).",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "99a380344579",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Aylin ve ailesi geçen hafta bize gelmediler. ____ onlar Japonya'ya gitti.",
+  "answer": "Çünkü",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Ils ne sont pas venus (conséquence), car ils sont allés au Japon (cause).",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "29f39f22a652",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Sınavdan düşük puan aldım. ____ annem bana kızdı.",
+  "answer": "Bu yüzden",
+  "alternatives": [
+   "Bu nedenle",
+   "Bu sebeple",
+   "Bunun için",
+   "O yüzden"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Mauvaise note (cause) → ma mère s'est fâchée (conséquence). Conséquence négative : bu yüzden est le plus naturel.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "03ea317393c4",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Transforme avec « bu yüzden » : Okula gitmiyorum, çünkü hastayım.",
+  "answer": "Hastayım, bu yüzden okula gitmiyorum.",
+  "alternatives": [
+   "Hastayım. Bu yüzden okula gitmiyorum."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "On inverse l'ordre : cause + bu yüzden + conséquence.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "4a8b8610e765",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Transforme avec « çünkü » : Çok işim var. Bu yüzden dışarı çıkmayacağım.",
+  "answer": "Dışarı çıkmayacağım, çünkü çok işim var.",
+  "alternatives": [
+   "Dışarı çıkmayacağım. Çünkü çok işim var."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "conséquence + çünkü + cause.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "9108b094bc8f",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "mcq",
+  "display_prompt": "Emin, senin ____ çok iyi Türkçe konuşuyorum.",
+  "answer": "sayende",
+  "alternatives": [],
+  "choices": [
+   "sayende",
+   "yüzünden"
+  ],
+  "hint": "",
+  "explanation": "Cause positive → sayesinde (senin sayende). Cause négative → yüzünden.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "d1d7db38215b",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Trafik ____ geç kaldım. (à cause de)",
+  "answer": "yüzünden",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Nom + yüzünden, sans possessif.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "a10f872569c9",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Bizim ____ proje bitti. (grâce à nous)",
+  "answer": "sayemizde",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "saye + miz + de → bizim sayemizde.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "395fdaad9a0a",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "fill_blank",
+  "display_prompt": "Benim ____ geç kaldık. (à cause de moi)",
+  "answer": "yüzümden",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "yüz + üm + den → benim yüzümden.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "9d95e29c53eb",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "mcq",
+  "display_prompt": "Spor yapıyorum. ____ çok sağlıklıyım.",
+  "answer": "Bu nedenle",
+  "alternatives": [],
+  "choices": [
+   "Çünkü",
+   "Bu nedenle",
+   "Senin yüzünden"
+  ],
+  "hint": "",
+  "explanation": "Cause (sport) puis conséquence positive → bu nedenle / bu sebeple / bu sayede.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "0a27bcfd2bd8",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je mange parce que j'ai faim.",
+  "answer": "Yemek yiyorum, çünkü açım.",
+  "alternatives": [
+   "Yemek yiyorum. Çünkü açım.",
+   "Yemek yiyorum çünkü açım."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "conséquence + çünkü + cause. aç (adjectif) + ım → açım.",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
+  "id": "446b4d500555",
+  "theme": "Connecteurs de cause et conséquence (çünkü, bu yüzden, sayesinde)",
+  "theme_slug": "connecteurs_cause",
+  "type": "translation",
+  "display_prompt": "[TR → FR] Türkçe müzik dinliyorum. Bu nedenle Türkçeyi hızlı öğrendim.",
+  "answer": "J'écoute de la musique turque. C'est pourquoi j'ai appris le turc rapidement.",
+  "alternatives": [
+   "J'écoute de la musique turque, c'est pourquoi j'ai appris le turc rapidement.",
+   "J'écoute de la musique turque. C'est pour ça que j'ai appris le turc vite.",
+   "J'écoute de la musique turque. C'est pourquoi j'ai appris le turc vite."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "bu nedenle = c'est pourquoi (neutre, soutenu).",
+  "reference": "turc_reference_grammaire.md#107-connecteurs-baglaçlar"
+ },
+ {
   "id": "564362630be6",
   "theme": "Connecteurs et expressions temporelles",
   "theme_slug": "connecteurs_temps",
@@ -3787,6 +4015,67 @@
   "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
  },
  {
+  "id": "8f5a7e082194",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Ben spor yaparım ama futbol ____. (sevmek, négatif)",
+  "answer": "sevmem",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Négatif geniş zaman à ben → -mAm : sevmem (jamais ✗ sevmezim).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "ac03de6b3deb",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "fill_blank",
+  "display_prompt": "Ben sigara ____. (içmek, négatif, habitude)",
+  "answer": "içmem",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Négatif habituel, ben → -mAm : içmem.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "4e73ad64b0c7",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "mcq",
+  "display_prompt": "« Ben yarın Taksim'e gelirim. » — quel emploi du geniş zaman ?",
+  "answer": "Futur probable",
+  "alternatives": [],
+  "choices": [
+   "Habitude",
+   "Demande polie",
+   "Proposition",
+   "Futur probable"
+  ],
+  "hint": "",
+  "explanation": "Environ 80 %, pas une promesse (≠ geleceğim).",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
+  "id": "5236dcbbc502",
+  "theme": "Geniş zaman -r / -Ar / -Ir",
+  "theme_slug": "genis_zaman",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je ne mens jamais.",
+  "answer": "Ben asla yalan söylemem.",
+  "alternatives": [
+   "Asla yalan söylemem.",
+   "Ben hiç yalan söylemem.",
+   "Hiç yalan söylemem."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Négatif habituel : söyle + mem.",
+  "reference": "turc_reference_grammaire.md#67-geniş-zaman--r---ar---ir--présent-large-aoriste-cours-du-0311"
+ },
+ {
   "id": "489b3f009d6b",
   "theme": "Harmonie vocalique & phonologie",
   "theme_slug": "harmonie_vocalique",
@@ -4763,6 +5052,35 @@
   ],
   "hint": "",
   "explanation": "Soin de la peau humaine → cilt. Avec possessif : cildim çok kuru (t → d devant voyelle).",
+  "reference": "turc_reference_sessions.md#126-bahane-vs-mazeret--fausse-excuse-vs-excuse-valable-cours-du-2710"
+ },
+ {
+  "id": "e2d04e0b8a58",
+  "theme": "Nuances lexicales — tek/yalnız, bahane/mazeret, saçma",
+  "theme_slug": "nuances_lexicales",
+  "type": "fill_blank",
+  "display_prompt": "Ben çok sus____, su var mı? (J'ai très soif. Verbe, passé.)",
+  "answer": "adım",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "susamak = avoir soif, comme acıkmak : on dit susadım (passé de changement d'état).",
+  "reference": "turc_reference_sessions.md#126-bahane-vs-mazeret--fausse-excuse-vs-excuse-valable-cours-du-2710"
+ },
+ {
+  "id": "76fbc7d32b6c",
+  "theme": "Nuances lexicales — tek/yalnız, bahane/mazeret, saçma",
+  "theme_slug": "nuances_lexicales",
+  "type": "translation",
+  "display_prompt": "[FR → TR] J'ai soif.",
+  "answer": "Susadım.",
+  "alternatives": [
+   "Ben susadım.",
+   "Çok susadım."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Verbe susamak au passé (≠ adjectif comme açım).",
   "reference": "turc_reference_sessions.md#126-bahane-vs-mazeret--fausse-excuse-vs-excuse-valable-cours-du-2710"
  },
  {
@@ -6113,6 +6431,276 @@
   "choices": [],
   "hint": "",
   "explanation": "gir + ebil + ir + sin → girebilirsin.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "2b04b7544835",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **almak** au potentiel geniş zaman (sen)",
+  "answer": "alabilirsin",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "al + abil + ir + sin → alabilirsin. Dernière voyelle a → -abil.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "7837d086fee5",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **ağlamak** au potentiel geniş zaman (biz)",
+  "answer": "ağlayabiliriz",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Racine en voyelle → y de liaison : ağla + y + abil + ir + iz → ağlayabiliriz.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "aee2f1f8e169",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **söylemek** au potentiel geniş zaman (onlar)",
+  "answer": "söyleyebilirler",
+  "alternatives": [
+   "söyleyebilir"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "söyle + y + ebil + ir + ler → söyleyebilirler (ou söyleyebilir).",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "53d10b768691",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **gelmek** au potentiel geniş zaman (ben) — forme négatif",
+  "answer": "gelemem",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "Négatif sans bil : gel + e + mem. Ben → -mAm, jamais ✗ gelemezim.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "82ebb9548e96",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **almak** au potentiel geniş zaman (sen) — forme négatif",
+  "answer": "alamazsın",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "al + a + maz + sın → alamazsın.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "7b80bfdf9c05",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **ağlamak** au potentiel geniş zaman (biz) — forme négatif",
+  "answer": "ağlayamayız",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "ağla + y + a + ma + y + ız → ağlayamayız. Biz → -mAyIz, jamais ✗ ağlayamazız.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "240007e6db46",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **söylemek** au potentiel geniş zaman (siz) — forme négatif",
+  "answer": "söyleyemezsiniz",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "söyle + y + e + mez + siniz → söyleyemezsiniz.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "65d929a74e1f",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **gelmek** au potentiel geniş zaman (ben) — forme interrogatif",
+  "answer": "gelebilir miyim?",
+  "alternatives": [
+   "gelebilir miyim"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "gelebilir + miyim : la particule mI porte la personne. Demande de permission.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "df18fef7f998",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "conjugation",
+  "display_prompt": "Conjugue **gelmek** au potentiel geniş zaman (biz) — forme interrogatif négatif",
+  "answer": "gelemez miyiz?",
+  "alternatives": [
+   "gelemez miyiz"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Question négative : gelemez + miyiz (y de liaison dans la particule).",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "0f1669cb2e71",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "fill_blank",
+  "display_prompt": "Kokoreç yiy____, çünkü iğrenç. (je ne peux pas, en général)",
+  "answer": "emem",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "ye → yiy (e → i) + e + mem → yiyemem. Incapacité générale → geniş zaman négatif.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "74b7395403c7",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "mcq",
+  "display_prompt": "« Bugün yağmur yağabilir. » — quel emploi de -(y)Abil ?",
+  "answer": "Probabilité (≈ belki)",
+  "alternatives": [],
+  "choices": [
+   "Capacité",
+   "Permission / ordre poli / proposition",
+   "Probabilité (≈ belki)",
+   "Conseil"
+  ],
+  "hint": "",
+  "explanation": "= Belki yağmur yağar. Environ 50 %.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "1117bd016189",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "mcq",
+  "display_prompt": "« Ne yapabilirim hocam? — Türkçe dizi izleyebilirsin. » — quel emploi de -(y)Abil dans la réponse ?",
+  "answer": "Conseil",
+  "alternatives": [],
+  "choices": [
+   "Capacité",
+   "Permission / ordre poli / proposition",
+   "Probabilité (≈ belki)",
+   "Conseil"
+  ],
+  "hint": "",
+  "explanation": "Tavsiye : on suggère une action utile. Aussi : Taksim'e gidebilirsiniz.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "6ccc34a6a657",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "mcq",
+  "display_prompt": "« Affedersiniz, içeri girebilir miyim? » — quel emploi de -(y)Abil ?",
+  "answer": "Permission / ordre poli / proposition",
+  "alternatives": [],
+  "choices": [
+   "Capacité",
+   "Permission / ordre poli / proposition",
+   "Probabilité (≈ belki)",
+   "Conseil"
+  ],
+  "hint": "",
+  "explanation": "Demander la permission. Ces emplois n'existent qu'au geniş zaman.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "c546af9531ca",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "mcq",
+  "display_prompt": "« Je ne peux pas marcher » — problème permanent, depuis toujours :",
+  "answer": "Yürüyemem.",
+  "alternatives": [],
+  "choices": [
+   "Yürümüyorum.",
+   "Yürüyemiyorum.",
+   "Yürüyemem."
+  ],
+  "hint": "",
+  "explanation": "Yürümüyorum = je ne veux pas · Yürüyemiyorum = problème en ce moment · Yürüyemem = problème permanent.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "0859ba734ca1",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "mcq",
+  "display_prompt": "« Fransızlar İngilizce konuşabilir ama ____. » (ils savent, mais ne veulent pas)",
+  "answer": "konuşmaz",
+  "alternatives": [],
+  "choices": [
+   "konuşmaz",
+   "konuşamaz"
+  ],
+  "hint": "",
+  "explanation": "konuşmaz = il ne veut pas (choix) · konuşamaz = il n'en est pas capable.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "ccd2af544cb1",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je peux soulever la table, mais je ne peux pas soulever l'armoire.",
+  "answer": "Masayı kaldırabilirim ama dolabı kaldıramam.",
+  "alternatives": [
+   "Masayı kaldırabilirim, ama dolabı kaldıramam."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Capacité : kaldır + abil + ir + im / kaldır + a + mam. Objets définis → accusatif.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "61537ef5f516",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Puis-je parler au directeur ?",
+  "answer": "Müdürle konuşabilir miyim?",
+  "alternatives": [
+   "Müdür ile konuşabilir miyim?"
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "konuşmak + -lA (avec). Demande polie → geniş zaman + miyim.",
+  "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
+ },
+ {
+  "id": "e5c113bfe39a",
+  "theme": "Mode du potentiel -(y)Abilmek",
+  "theme_slug": "potentiel_abilmek",
+  "type": "translation",
+  "display_prompt": "[TR → FR] Gelecek yaz tatile Bursa'ya gidebiliriz.",
+  "answer": "L'été prochain, nous pourrions aller en vacances à Bursa.",
+  "alternatives": [
+   "L'été prochain nous pourrions aller en vacances à Bursa.",
+   "L'été prochain, nous pouvons aller en vacances à Bursa.",
+   "L'été prochain nous pouvons aller en vacances à Bursa."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "Emploi probabilité : ce n'est pas sûr (≈ belki gideriz).",
   "reference": "turc_reference_grammaire.md#73--yabilmek--pouvoir-capacité-requête-polie"
  },
  {
@@ -7875,6 +8463,34 @@
   "choices": [],
   "hint": "",
   "explanation": "neler + den : la question porte le cas demandé par le verbe.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "9e7c37f3c1cf",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "fill_blank",
+  "display_prompt": "Yapay zeka____ bahsediyorum. (Je parle de l'IA.)",
+  "answer": "dan",
+  "alternatives": [],
+  "choices": [],
+  "hint": "",
+  "explanation": "bahsetmek gouverne l'ablatif -DAn : yapay zekadan bahsetmek = yapay zeka hakkında konuşmak.",
+  "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
+ },
+ {
+  "id": "bbbc908423f4",
+  "theme": "Valence verbale (verbe + cas)",
+  "theme_slug": "valence_verbale",
+  "type": "translation",
+  "display_prompt": "[FR → TR] Je parle de l'intelligence artificielle. (bahsetmek)",
+  "answer": "Yapay zekadan bahsediyorum.",
+  "alternatives": [
+   "Ben yapay zekadan bahsediyorum."
+  ],
+  "choices": [],
+  "hint": "",
+  "explanation": "-DAn bahsetmek. bahset + iyor : t → d devant voyelle (bahsediyorum).",
   "reference": "turc_reference_grammaire.md#valence-verbale-verbes--cas"
  },
  {
